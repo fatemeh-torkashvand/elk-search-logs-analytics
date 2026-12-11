@@ -1,0 +1,26 @@
+{
+  "settings": {
+    "number_of_shards": 1,
+    "number_of_replicas": 1
+  },
+  "mappings": {
+    "dynamic": "strict",
+    "properties": {
+      "@timestamp": {
+        "type": "date"
+      },
+      "raw_message": {
+        "type": "text"
+      },
+      "error_reasons": {
+        "type": "keyword"
+      },
+      "tags": {
+        "type": "keyword"
+      },
+      "request_id": {
+        "type": "keyword"
+      }
+    }
+  }
+}

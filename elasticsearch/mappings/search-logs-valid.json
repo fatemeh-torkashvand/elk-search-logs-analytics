@@ -1,0 +1,44 @@
+{
+  "settings": {
+    "number_of_shards": 1,
+    "number_of_replicas": 1
+  },
+  "mappings": {
+    "dynamic": "strict",
+    "properties": {
+      "@timestamp": {
+        "type": "date"
+      },
+      "ts": {
+        "type": "keyword"
+      },
+      "request_id": {
+        "type": "keyword"
+      },
+      "user_id": {
+        "type": "keyword"
+      },
+      "city": {
+        "type": "keyword"
+      },
+      "platform": {
+        "type": "keyword"
+      },
+      "app_version": {
+        "type": "keyword"
+      },
+      "query": {
+        "type": "text"
+      },
+      "results_count": {
+        "type": "integer"
+      },
+      "status": {
+        "type": "integer"
+      },
+      "response_ms": {
+        "type": "double"
+      }
+    }
+  }
+}
